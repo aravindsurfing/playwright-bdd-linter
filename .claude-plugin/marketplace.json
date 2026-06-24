@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "playwright-bdd-linter",
+  "owner": {
+    "name": "Aravind Pandiyan"
+  },
+  "description": "Community plugin that lints Playwright + pytest-bdd test code for anti-patterns on every edit.",
+  "plugins": [
+    {
+      "name": "playwright-bdd-linter",
+      "source": "./plugins/playwright-bdd-linter",
+      "description": "A PostToolUse hook that flags Playwright/pytest-bdd anti-patterns as you write them: async/await in sync code, time.sleep(), hardcoded URLs/credentials, and untagged BDD scenarios.",
+      "category": "testing",
+      "keywords": ["playwright", "pytest", "pytest-bdd", "bdd", "linter", "hook", "best-practices", "test-automation"]
+    }
+  ]
+}

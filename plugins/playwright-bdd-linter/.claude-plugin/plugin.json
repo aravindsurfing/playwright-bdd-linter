@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "playwright-bdd-linter",
+  "displayName": "Playwright BDD Linter",
+  "version": "0.1.0",
+  "description": "Lints Playwright (sync API) + pytest-bdd test code on every edit and feeds violations back to Claude: no async/await, no time.sleep(), no hardcoded URLs/credentials, and tagged BDD scenarios.",
+  "author": {
+    "name": "Aravind Pandiyan"
+  },
+  "license": "MIT",
+  "keywords": ["playwright", "pytest", "pytest-bdd", "bdd", "linter", "hook", "best-practices", "python"]
+}
